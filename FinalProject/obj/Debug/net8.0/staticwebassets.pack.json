@@ -1,0 +1,333 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FinalProject.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FinalProject.7jm69x14sz.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\5a1ddc4b-2c39-4925-9a9a-9d24a17ae4a0_Samsung Galaxy A71 5G.jpg",
+      "PackagePath": "staticwebassets\\images\\5a1ddc4b-2c39-4925-9a9a-9d24a17ae4a0_Samsung Galaxy A71 5G.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\62fd2a5d-1c2f-418e-997f-40775027e121_Test.jpeg",
+      "PackagePath": "staticwebassets\\images\\62fd2a5d-1c2f-418e-997f-40775027e121_Test.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\8d12dd4d-fa18-4aca-9c9e-eae2db036e95_iPhone 15 Pro Max.jpg",
+      "PackagePath": "staticwebassets\\images\\8d12dd4d-fa18-4aca-9c9e-eae2db036e95_iPhone 15 Pro Max.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\983145a7-60ff-4ec8-8ab4-92790b514022_iPhone 15 Pro Max.jpeg",
+      "PackagePath": "staticwebassets\\images\\983145a7-60ff-4ec8-8ab4-92790b514022_iPhone 15 Pro Max.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\9c6cdda4-1152-4e1e-bcfd-74900185d2dc_iPhone 15 Pro Max.jpg",
+      "PackagePath": "staticwebassets\\images\\9c6cdda4-1152-4e1e-bcfd-74900185d2dc_iPhone 15 Pro Max.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\background1.jpeg",
+      "PackagePath": "staticwebassets\\images\\background1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\ddc2b40b-3eb5-4bf0-94fe-35bd895b4ff6_iPhone 15 Pro Max.jpeg",
+      "PackagePath": "staticwebassets\\images\\ddc2b40b-3eb5-4bf0-94fe-35bd895b4ff6_iPhone 15 Pro Max.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\e8bc9f7b-88ac-450d-9984-9d86d08d964e_iPhone 15 Pro Max.jpg",
+      "PackagePath": "staticwebassets\\images\\e8bc9f7b-88ac-450d-9984-9d86d08d964e_iPhone 15 Pro Max.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\galaxya71.jpg",
+      "PackagePath": "staticwebassets\\images\\galaxya71.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\galaxys24.jpg",
+      "PackagePath": "staticwebassets\\images\\galaxys24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\galaxys24fe.jpg",
+      "PackagePath": "staticwebassets\\images\\galaxys24fe.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\iphone11.jpg",
+      "PackagePath": "staticwebassets\\images\\iphone11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\iphone13.jpg",
+      "PackagePath": "staticwebassets\\images\\iphone13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\iphone14pro.jpeg",
+      "PackagePath": "staticwebassets\\images\\iphone14pro.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\iphone15promax.jpeg",
+      "PackagePath": "staticwebassets\\images\\iphone15promax.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\images\\mainbackground.jpg",
+      "PackagePath": "staticwebassets\\images\\mainbackground.jpg"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\danka\\OneDrive\\سطح المكتب\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FinalProject.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FinalProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FinalProject.props",
+      "PackagePath": "build\\FinalProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FinalProject.props",
+      "PackagePath": "buildMultiTargeting\\FinalProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FinalProject.props",
+      "PackagePath": "buildTransitive\\FinalProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

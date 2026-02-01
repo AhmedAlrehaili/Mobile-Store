@@ -1,0 +1,585 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\shared\\insertitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\insertitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\orders\\cataloguebuy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\orders\\cataloguebuy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\adminhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\adminhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\addadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\addadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\email.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\email.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\customerhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\customerhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\useraccounts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\useraccounts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\shared\\_layout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_layout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\orders\\myorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\orders\\myorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\views\\orders\\itembuydetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\orders\\itembuydetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\controllers\\useraccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\useraccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\useraccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\useraccounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\phoneorderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\phoneorderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\models\\buyitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\buyitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\data\\finalprojectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\data\\finalprojectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|c:\\users\\danka\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\thefinalproject\\finalproject\\finalproject\\controllers\\getnameapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9F5CE2C-89B1-4C05-A653-8552E17BB69E}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\getnameapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Delete.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:15:22.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Create.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\Create.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Create.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:15:10.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\AddAdmin.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\AddAdmin.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\AddAdmin.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\AddAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T17:52:08.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "FinalProject\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "FinalProject\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAAoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-21T16:40:54.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "email.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\email.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\email.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\email.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\email.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T17:32:38.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\appsettings.json",
+              "RelativeToolTip": "FinalProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T04:25:59.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CatalogueBuy.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\orders\\CatalogueBuy.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\orders\\CatalogueBuy.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\orders\\CatalogueBuy.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\orders\\CatalogueBuy.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:18:32.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "adminhome.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\adminhome.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\adminhome.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\adminhome.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\adminhome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T01:56:52.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "insertitem.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\insertitem.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\insertitem.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\insertitem.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\insertitem.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T20:31:38.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Details.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\Details.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Details.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:15:28.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Edit.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:15:31.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\Index.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:15:41.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\login.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\login.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\login.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:15:46.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "customerHome.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\customerHome.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\useraccounts\\customerHome.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\useraccounts\\customerHome.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\useraccounts\\customerHome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T01:53:36.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\items\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\items\\Index.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\items\\Index.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\items\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T01:59:44.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "itemBuyDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\orders\\itemBuyDetail.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\orders\\itemBuyDetail.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\orders\\itemBuyDetail.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\orders\\itemBuyDetail.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCYAAACbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T17:20:47.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_AuthLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_AuthLayout.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_AuthLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T17:50:47.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\orders\\MyOrder.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\orders\\MyOrder.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\orders\\MyOrder.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\orders\\MyOrder.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T17:24:57.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T17:31:16.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout1.cshtml",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\_Layout1.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_Layout1.cshtml",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Views\\Shared\\_Layout1.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_Layout1.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T16:49:00.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "report.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\report.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\report.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\report.cs",
+              "RelativeToolTip": "FinalProject\\Models\\report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T03:05:10.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "phoneorderline.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\phoneorderline.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\phoneorderline.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\phoneorderline.cs",
+              "RelativeToolTip": "FinalProject\\Models\\phoneorderline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:13:01.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "orders.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\orders.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\orders.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\orders.cs",
+              "RelativeToolTip": "FinalProject\\Models\\orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:14:33.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "items.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\items.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\items.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\items.cs",
+              "RelativeToolTip": "FinalProject\\Models\\items.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:09:23.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "FinalProject\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:21:00.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "customer.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\customer.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\customer.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\customer.cs",
+              "RelativeToolTip": "FinalProject\\Models\\customer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:20:49.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "useraccounts.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\useraccounts.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\useraccounts.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\useraccounts.cs",
+              "RelativeToolTip": "FinalProject\\Models\\useraccounts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:16:32.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "useraccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\useraccountsController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\useraccountsController.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\useraccountsController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\useraccountsController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowGkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:26:35.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ordersController.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\ordersController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\ordersController.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\ordersController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\ordersController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwB8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:27:03.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "itemsController.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\itemsController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\itemsController.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\itemsController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\itemsController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAiwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:25:28.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:18:50.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FinalProjectContext.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Data\\FinalProjectContext.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Data\\FinalProjectContext.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Data\\FinalProjectContext.cs",
+              "RelativeToolTip": "FinalProject\\Data\\FinalProjectContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:45:38.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "buyitems.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\buyitems.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\buyitems.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Models\\buyitems.cs",
+              "RelativeToolTip": "FinalProject\\Models\\buyitems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:17:58.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "getnameAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\getnameAPIController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\getnameAPIController.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Controllers\\getnameAPIController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\getnameAPIController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:18:30.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\danka\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\TheFinalProject\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeToolTip": "FinalProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:27:50.065Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

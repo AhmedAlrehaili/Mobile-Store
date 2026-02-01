@@ -1,0 +1,94 @@
+﻿@model IEnumerable<FinalProject.Models.items>
+
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container my-5">
+
+    <h1 class="mb-4 text-center">Dashboard</h1>
+
+    <!-- Pie Chart -->
+    <div class="row justify-content-center mb-5">
+        <div class="col-lg-4 col-md-6 text-center">
+            <canvas id="categoryChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Item Cards -->
+    <div class="row">
+        @foreach (var item in Model ?? Enumerable.Empty<FinalProject.Models.items>())
+        {
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card shadow-sm h-100">
+
+                    <img src="~/images/@item.imgfile"
+                         class="card-img-top img-fluid"
+                         style="height:160px; object-fit:contain;"
+                         alt="@item.name" />
+
+                    <div class="card-body text-center">
+                        <h6 class="card-title text-truncate">@item.name</h6>
+
+                        <p class="mb-1">
+                            <strong>Category:</strong>
+                            @(item.category == 1 ? "iPhone" : "Galaxy")
+                        </p>
+
+                        <p class="mb-0">
+                            <strong>Quantity:</strong> @item.quantity
+                        </p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+<script>
+    const ctx = document.getElementById('categoryChart');
+
+    new Chart(ctx, {
+        type: 'pie',
+        data: {
+            labels: ['iPhone', 'Galaxy'],
+            datasets: [{
+                data: [@ViewData["d1"], @ViewData["d2"]],
+                backgroundColor: [
+                    'rgba(220, 53, 69, 0.8)',   // red
+                    'rgba(13, 110, 253, 0.8)'   // blue
+                ],
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                },
+                title: {
+                    display: true,
+                    text: 'Items by Category'
+                },
+                datalabels: {
+                    formatter: (value, ctx) => {
+                        let total = ctx.chart.data.datasets[0].data.reduce((a, b) => a + b, 0);
+                        return ((value / total) * 100).toFixed(1) + '%';
+                    },
+                    color: '#fff',
+                    font: {
+                        weight: 'bold'
+                    }
+                }
+            }
+        },
+        plugins: [ChartDataLabels]
+    });
+</script>

@@ -1,0 +1,101 @@
+﻿@{
+    ViewData["Title"] = "Register";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="auth-wrap">
+    <div class="auth-card">
+        <div class="auth-card-header">
+            <div class="brand-mark">
+                <span class="brand-dot"></span>
+                <span class="brand-name">MobileStore</span>
+            </div>
+            <h1 class="auth-title">Create your account</h1>
+            <p class="auth-subtitle">Register to start shopping and tracking your orders.</p>
+        </div>
+
+        @if (ViewData["message"] != null)
+        {
+            <div class="alert alert-warning mt-3 mb-0">
+                @ViewData["message"]
+            </div>
+        }
+
+        <form asp-action="registration" method="post" class="auth-form mt-3">
+            <div class="row g-3">
+                <div class="col-12">
+                    <label class="form-label" for="name">Username</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Enter username" required />
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="Enter email" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label" for="job">Job</label>
+                    <input type="text" class="form-control" id="job" name="job" placeholder="Enter job" />
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label" for="location">Location</label>
+                    <input type="text" class="form-control" id="location" name="location" placeholder="Enter location" />
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label" for="married">Marital Status</label>
+                    <select class="form-select" id="married" name="married" required>
+                        <option value="">--Select--</option>
+                        <option value="Yes">Married</option>
+                        <option value="No">Single</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label" for="gender">Gender</label>
+                    <select class="form-select" id="gender" name="gender" required>
+                        <option value="">--Select--</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label" for="pass">Password</label>
+                    <input type="password" class="form-control" id="pass" name="pass" placeholder="Enter password" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label class="form-label" for="confirmPass">Confirm Password</label>
+                    <input type="password" class="form-control" id="confirmPass" name="confirmPass" placeholder="Confirm password" required />
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary w-100 btn-auth">
+                        Create Account
+                    </button>
+                </div>
+            </div>
+
+            <div class="auth-footer">
+                <span class="text-muted">Already have an account?</span>
+                <a asp-action="login" asp-controller="useraccounts">Login</a>
+            </div>
+        </form>
+    </div>
+
+    <div class="auth-side">
+        <div class="auth-side-inner">
+            <h2 class="auth-side-title">Join MobileStore</h2>
+            <p class="auth-side-text">
+                Save your purchases, view order history, and get access to discounted items.
+            </p>
+            <div class="auth-badges">
+                <span class="chip">Secure Session</span>
+                <span class="chip">Order History</span>
+                <span class="chip">Member Deals</span>
+            </div>
+        </div>
+    </div>
+</div>

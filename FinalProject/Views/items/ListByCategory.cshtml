@@ -1,0 +1,44 @@
+﻿@model IEnumerable<FinalProject.Models.items>
+
+@{
+    ViewData["Title"] = "Items by Category";
+}
+
+
+
+<h1>Items by Category</h1>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+            <th>Discount</th>
+            <th>Category</th>
+            <th>Quantity</th>
+            <th>Image</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.name</td>
+                <td>@item.description</td>
+                <td>@item.price</td>
+                <td>@item.discount</td>
+                <td>@(item.category == 1 ? "iPhone" : "Galaxy")</td>
+                <td>@item.quantity</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.imgfile))
+                    {
+                        <img src="~/images/@item.imgfile" width="80" />
+                    }
+                </td>
+              
+            </tr>
+        }
+    </tbody>
+</table>

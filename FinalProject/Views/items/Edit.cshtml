@@ -1,0 +1,63 @@
+﻿@model FinalProject.Models.items
+
+@{
+    ViewData["Title"] = "Edit Item";
+}
+
+<h2>Edit Item</h2>
+
+<form asp-action="Edit" enctype="multipart/form-data">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="name"></label>
+        <input asp-for="name" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="description"></label>
+        <textarea asp-for="description" class="form-control"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="price"></label>
+        <input asp-for="price" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Discount</label><br />
+        <input type="radio" asp-for="discount" value="yes" /> Yes
+        <input type="radio" asp-for="discount" value="no" /> No
+    </div>
+
+    <div class="form-group">
+        <label asp-for="category"></label>
+        <select asp-for="category" class="form-control">
+            <option value="1" selected="@(@Model.category == 1)">iPhone</option>
+            <option value="2" selected="@(@Model.category == 2)">Galaxy</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="quantity"></label>
+        <input asp-for="quantity" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Current Image</label><br />
+        @if (!string.IsNullOrEmpty(Model.imgfile))
+        {
+            <img src="~/images/@Model.imgfile" width="100" />
+        }
+    </div>
+
+    <div class="form-group">
+        <label>Change Image</label>
+        <input type="file" name="file" class="form-control" />
+    </div>
+
+    <div class="form-group mt-2">
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>

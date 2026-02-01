@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "FinalProject.Controllers.getnameAPIController",
+    "Method": "Get",
+    "RelativePath": "api/getname",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "role",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

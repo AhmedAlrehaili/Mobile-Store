@@ -1,0 +1,267 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+/* ===== AUTH PAGES (LOGIN/REGISTER) ===== */
+.auth-body {
+    background: radial-gradient(900px 600px at 15% 10%, rgba(37,99,235,.20), transparent 55%), radial-gradient(900px 600px at 85% 20%, rgba(34,197,94,.16), transparent 55%), linear-gradient(180deg, #0b1220 0%, #0f172a 45%, #0b1220 100%);
+    color: #e5e7eb;
+    min-height: 100vh;
+}
+
+.auth-main {
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+}
+
+.auth-wrap {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+@media (min-width: 992px) {
+    .auth-wrap {
+        grid-template-columns: 420px 1fr;
+        align-items: stretch;
+    }
+}
+
+.auth-card {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(0,0,0,.35);
+    padding: 22px;
+}
+
+.auth-card-header .brand-mark {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.brand-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #2563eb, #22c55e);
+    box-shadow: 0 0 0 6px rgba(37,99,235,.12);
+}
+
+.brand-name {
+    font-weight: 900;
+    letter-spacing: .3px;
+}
+
+.auth-title {
+    font-weight: 900;
+    margin: 0;
+}
+
+.auth-subtitle {
+    margin: 6px 0 0 0;
+    color: rgba(229,231,235,.75);
+}
+
+.auth-form .form-control {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    color: #e5e7eb;
+    border-radius: 14px;
+}
+
+    .auth-form .form-control:focus {
+        box-shadow: 0 0 0 0.2rem rgba(37,99,235,.25);
+        border-color: rgba(37,99,235,.55);
+    }
+
+.btn-auth {
+    border-radius: 14px;
+    font-weight: 800;
+    letter-spacing: .2px;
+}
+
+.auth-footer {
+    margin-top: 14px;
+    text-align: center;
+}
+
+    .auth-footer a {
+        font-weight: 800;
+        margin-left: 6px;
+    }
+
+.auth-side {
+    display: none;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,.10);
+    background: linear-gradient(135deg, rgba(37,99,235,.22), rgba(34,197,94,.14));
+    box-shadow: 0 18px 45px rgba(0,0,0,.25);
+    overflow: hidden;
+}
+
+@media (min-width: 992px) {
+    .auth-side {
+        display: block;
+    }
+}
+
+.auth-side-inner {
+    height: 100%;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-side-title {
+    font-weight: 900;
+    margin: 0 0 10px 0;
+}
+
+.auth-side-text {
+    margin: 0 0 16px 0;
+    color: rgba(229,231,235,.85);
+}
+
+.auth-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.16);
+    background: rgba(255,255,255,.08);
+    font-size: 12px;
+    font-weight: 800;
+}
+.auth-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.10);
+}
+/* Admin tables */
+.table-hover tbody tr:hover {
+    background: rgba(255,255,255,.05);
+}
+
+.img-thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.05);
+}
+/* Customer home extras */
+.product-price {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.store-grid .card-body {
+    padding: 14px 14px 16px 14px;
+}
+
+
+.card,
+.card-body {
+    background: rgba(255,255,255,0.01);
+    backdrop-filter: blur(6px);
+}
+
+    .card h5,
+    .card p,
+    .card .product-price,
+    .card .product-chip,
+    .card .badge {
+        color: #fff; /* white text */
+    }
+
+body, .container, main {
+    color: #fff; /* white text by default */
+}
+
+table, table th, table td {
+    color: #fff;
+}
+
+
+
+
+/* Only affects the email page inputs */
+.email-form input,
+.email-form textarea {
+    color: #000; /* black text */
+    background: #fff; /* keep background white */
+}
+
+.email-form label {
+    color: #000; /* black labels */
+}
+
+
+/* Only affects Add Admin page inputs */
+.addadmin-form input {
+    color: #fff; /* white text */
+    background: rgba(255,255,255,0.1); /* semi-transparent to match glass style */
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.addadmin-form label {
+    color: #fff; /* white labels */
+    font-weight: bold;
+}
+
+.addadmin-form {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* Only affects this insert item modal */
+.insert-item-modal label,
+.insert-item-modal input,
+.insert-item-modal textarea,
+.insert-item-modal select,
+.insert-item-modal .modal-title,
+.insert-item-modal .form-group {
+    color: #000; /* black text */
+}
+
+.insert-item-modal input,
+.insert-item-modal textarea,
+.insert-item-modal select {
+    background: #fff; /* white background for readability */
+}
+

@@ -1,0 +1,62 @@
+﻿@model IEnumerable<FinalProject.Models.items>
+
+@{
+    ViewData["Title"] = "Catalogue";
+    Layout = "~/Views/Shared/_Layout1.cshtml";
+}
+
+<div class="container my-5">
+    <h2 class="text-center mb-4">Catalogue</h2>
+
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card shadow-sm h-100">
+
+                    <!-- Image -->
+                    <img src="~/images/@item.imgfile"
+                         class="card-img-top img-fluid"
+                         style="height:160px; object-fit:contain;"
+                         alt="@item.name" />
+
+                    <!-- Body -->
+                    <div class="card-body text-center">
+                        <h6 class="card-title text-truncate">@item.name</h6>
+
+                        <p class="small text-muted text-truncate">
+                            @item.description
+                        </p>
+
+                        <p class="mb-1">
+                            <strong>Price:</strong> $@item.price
+                        </p>
+
+                        <p class="mb-1">
+                            <strong>Discount:</strong> @item.discount
+                        </p>
+
+                        <p class="mb-1">
+                            <strong>Category:</strong>
+                            @(item.category == 1 ? "iPhone" : "Galaxy")
+                        </p>
+
+                        <p class="mb-0">
+                            <strong>Qty:</strong> @item.quantity
+                        </p>
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="card-footer text-center ">
+                        <a class="btn btn-primary btn-sm"
+                           asp-action="itemBuyDetail"
+                           asp-route-id="@item.Id">
+                            Buy
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        }
+    </div>
+</div>

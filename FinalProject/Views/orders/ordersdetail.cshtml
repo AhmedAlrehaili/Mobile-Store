@@ -1,0 +1,56 @@
+﻿@model IEnumerable<FinalProject.Models.orders>
+
+@{
+    var role = Context.Session.GetString("Role") ?? "customer"; // default to customer
+    Layout = role == "admin" ? "~/Views/Shared/_Layout.cshtml" : "~/Views/Shared/_Layout1.cshtml";
+    ViewData["Title"] = "Orders Detail";
+}
+
+
+<h1>Orders</h1>
+
+@if (!Model.Any())
+{
+    <p>You have no orders yet.</p>
+}
+else
+{
+    var allItems = (Dictionary<int, List<FinalProject.Models.phoneorderline>>)ViewBag.OrderItems;
+
+    @foreach (var order in Model)
+    {
+        <div class="card mb-3">
+            <div class="card-header">
+                <strong>Order ID:</strong> @order.Id |
+                <strong>Date:</strong> @order.orderdate.ToShortDateString() |
+                <strong>Total:</strong> @order.total SR
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Item Name</th>
+                            <th>Quantity</th>
+                            <th>Price (SR)</th>
+                            <th>Subtotal (SR)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in allItems[order.Id])
+                        {
+                            <tr>
+                                <td>@item.itemname</td>
+                                <td>@item.itemquant</td>
+                                <td>@item.itemprice</td>
+                                <td>@(item.itemquant * item.itemprice)</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    }
+    <a href="@ViewData["ReturnUrl"]" class="btn btn-secondary">Back</a>
+
+}
